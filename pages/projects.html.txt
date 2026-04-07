@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Projects - Akhunzada</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>My Projects</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="projects fade-in">
+    <div class="project-card">
+      <img src="../images/fourluma.png" alt="Fourluma Project">
+      <h2>Fourluma</h2>
+      <p>Wellness & skincare e-commerce website.</p>
+    </div>
+    <div class="project-card">
+      <img src="../images/imposingperfume.png" alt="Imposing Perfume Project">
+      <h2>Imposing Perfume</h2>
+      <p>Luxury perfume e-commerce website.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Akhunzada | All Rights Reserved</p>
+    <div class="social-links">
+      <a href="https://github.com/akhunzada" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/akhunzada" target="_blank">LinkedIn</a>
+      <a href="mailto:akhunzada@example.com">Email</a>
+    </div>
+  </footer>
+</body>
+</html>

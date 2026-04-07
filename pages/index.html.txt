@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Akhunzada Portfolio</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Portfolio</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button id="darkModeToggle">?? Dark Mode</button>
+  </header>
+
+  <section class="hero fade-in">
+    <img src="../images/profile.jpg" alt="Akhunzada">
+    <h2>Hello, I'm Akhunzada</h2>
+    <p>A passionate web developer learning HTML, CSS, JavaScript, and WordPress.</p>
+    <a href="projects.html" class="btn">View My Work</a>
+  </section>
+
+  <section class="skills fade-in">
+    <h2>My Skills</h2>
+    <div class="skill-list">
+      <div class="skill"><img src="../images/html.png" alt="HTML"><p>HTML</p></div>
+      <div class="skill"><img src="../images/css.png" alt="CSS"><p>CSS</p></div>
+      <div class="skill"><img src="../images/js.png" alt="JavaScript"><p>JavaScript</p></div>
+      <div class="skill"><img src="../images/wordpress.png" alt="WordPress"><p>WordPress</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Akhunzada | All Rights Reserved</p>
+    <div class="social-links">
+      <a href="https://github.com/akhunzada" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/akhunzada" target="_blank">LinkedIn</a>
+      <a href="mailto:akhunzada@example.com">Email</a>
+    </div>
+  </footer>
+</body>
+</html>
